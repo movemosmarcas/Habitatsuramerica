@@ -1657,3 +1657,21 @@ body {
     text-transform: uppercase;
     font-weight: 700;
 }
+
+/* Promo 2027: botón del hero que abre el formulario */
+.hero-promo-btn {
+    margin-top: 2.5rem;
+    font-size: 1.1rem;
+    padding: 1rem 2.5rem;
+    font-weight: 700;
+}
+@media (max-width: 576px) {
+    .hero-promo-btn {
+        white-space: normal;
+        font-size: 1rem;
+        padding: 1rem 1.5rem;
+    }
+}
+@media (min-width: 1025px) {
+    .hero-text-area { max-width: 640px; }
+}
