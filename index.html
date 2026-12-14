@@ -15,7 +15,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
     
     <!-- CSS -->
-    <link rel="stylesheet" href="style.css?v=42">
+    <link rel="stylesheet" href="style.css?v=43">
+    <link rel="stylesheet" href="experiencias.css?v=1">
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -49,14 +50,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             
             <div class="hero-content">
                 <div class="hero-text-area">
-                    <div class="hero-eyebrow">UN CUIDADO DE LUJO</div>
-                    <h1 class="hero-title">PARA VIVIR PLENAMENTE</h1>
-                    <a href="https://wa.me/573206872012?text=Hola%2C%20quisiera%20saber%20m%C3%A1s%20de%20los%20planes%20residenciales%20de%20H%C3%A1bitat%20Suram%C3%A9rica" target="_blank" class="wa-testimonial-btn wa-hero-btn">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.888-.788-1.489-1.761-1.663-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.575-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-                        </svg>
-                        SOLICITA INFORMACIÓN
-                    </a>
+                    <div class="hero-eyebrow">VIVE EN HÁBITAT SURAMÉRICA EN EL 2027</div>
+                    <h1 class="hero-title">CON LOS PRECIOS DE 2026</h1>
+                    <button type="button" class="cta-btn hero-promo-btn" onclick="openFormModal()">RESERVA HASTA EL 30 DE ENERO</button>
                 </div>
             </div>
         </section>
@@ -94,54 +90,248 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
 </section>
 
-        <section class="video-section">
-            <div class="video-container-wrapper">
-                <div class="video-column">
-                    <div class="video-box">
-                        <img src="habitat_gallery/20260210-DEV-GOOGLE-IMAGE-ADS-ENTORNODETALLES idea 1.webp" alt="Compañía y cuidado" class="video-thumb">
-                    </div>
-                </div>
-                
-                <div class="video-text">
-                    <h2 class="section-title" style="margin-bottom: 0.8rem;">Siéntete en casa</h2>
-                    <p style="font-size: 1.3rem; color: var(--text-dark); margin: 0 0 1.5rem 0; font-family: var(--font-body); line-height: 1.5;">Vive con todas tus pertenencias y comodidades a tu medida</p>
-                    
-                    <button class="cta-btn" style="margin-top: 1rem;" onclick="openFormModal()">SOLICITA INFORMACIÓN</button>
-                </div>
+        <!-- LAS 10 EXPERIENCIAS (mismo recorrido de la landing Country Club) -->
+        <section class="hx hx-exp" id="experiencias">
+          <div class="hx-wrap">
+            <div class="hx-head">
+              <span class="hx-eyebrow">Un día en Hábitat Suramérica</span>
+              <h2>Las 10 experiencias que vive <em>un residente</em></h2>
+              <p>Recorre cómo se vive en Hábitat Suramérica y descubre por qué tantas familias nos eligen.</p>
             </div>
-        </section>
-        <section class="video-section">
-            <div class="video-container-wrapper row-reverse">
-                <div class="video-column">
-                    <div class="video-box" style="box-shadow: 0 20px 40px rgba(0,0,0,0.15);">
-                        <img src="habitat_gallery/gemini_opt.webp" alt="Vive en tu propia casa" class="video-thumb" style="object-position: bottom;">
-                    </div>
+
+            <nav class="hx-nav" aria-label="Las 10 experiencias">
+              <span>Las 10 experiencias</span>
+              <div class="hx-pills">
+                <a class="hx-pill active" href="#exp-1" data-nav="1">01</a><a class="hx-pill" href="#exp-2" data-nav="2">02</a><a class="hx-pill" href="#exp-3" data-nav="3">03</a><a class="hx-pill" href="#exp-4" data-nav="4">04</a><a class="hx-pill" href="#exp-5" data-nav="5">05</a><a class="hx-pill" href="#exp-6" data-nav="6">06</a><a class="hx-pill" href="#exp-7" data-nav="7">07</a><a class="hx-pill" href="#exp-8" data-nav="8">08</a><a class="hx-pill" href="#exp-9" data-nav="9">09</a><a class="hx-pill" href="#exp-10" data-nav="10">10</a>
+              </div>
+              <a class="hx-go" href="#planes">Ver el plan →</a>
+            </nav>
+
+            <div class="hx-cards">
+              <article class="hx-card" id="exp-1" data-exp="1">
+                <div class="hx-media"><img src="habitat_gallery/piscina.webp" alt="Residentes disfrutando la piscina de Hábitat" loading="lazy"><div class="hx-num">01<small>de 10</small></div></div>
+                <div class="hx-body">
+                  <span class="hx-eyebrow">Piscina</span>
+                  <h3>Mañanas de piscina climatizada, a tu ritmo</h3>
+                  <p class="hx-txt">Nadar, flotar o hacer <strong>aquagym</strong> en una piscina climatizada pensada para el adulto mayor, rodeada de jardines y con acompañamiento del equipo durante cada actividad.</p>
+                  <div class="hx-plus"><b>Lo que hace la diferencia</b><span>Accesos seguros, temperatura agradable todo el año y personal pendiente mientras disfrutas.</span></div>
+                  <div class="hx-foot"><a class="hx-next" href="#exp-2">Experiencia 02 ↓</a><a class="hx-btn hx-btn-verde" href="#planes">Quiero vivirlo</a></div>
                 </div>
-                
-                <div class="video-text">
-                    <h2 class="section-title" style="margin-bottom: 0.8rem;">Disfruta de tu propio club</h2>
-                    <p style="font-size: 1.3rem; color: var(--text-dark); margin: 0 0 1.5rem 0; font-family: var(--font-body); line-height: 1.5;">rodeado de naturaleza y espacios abiertos</p>
-                    <button class="cta-btn" style="margin-top: 1rem;" onclick="openFormModal()">SOLICITA INFORMACIÓN</button>
+              </article>
+
+              <article class="hx-card flip" id="exp-2" data-exp="2">
+                <div class="hx-media"><img src="habitat_gallery/Gym.webp" alt="Residente entrenando en el gimnasio con acompañamiento" loading="lazy"><div class="hx-num">02<small>de 10</small></div></div>
+                <div class="hx-body">
+                  <span class="hx-eyebrow">Gimnasio</span>
+                  <h3>Gimnasio adaptado con acompañamiento de fisioterapia</h3>
+                  <p class="hx-txt">Máquinas y rutinas adaptadas para mantener la movilidad, la fuerza y el equilibrio. Cada residente entrena con el <strong>acompañamiento de nuestro equipo de fisioterapia</strong>, sin presión y con objetivos reales.</p>
+                  <div class="hx-plus"><b>Lo que hace la diferencia</b><span>Te sientes más fuerte e independiente cada semana.</span></div>
+                  <div class="hx-foot"><a class="hx-next" href="#exp-3">Experiencia 03 ↓</a><a class="hx-btn hx-btn-verde" href="#planes">Quiero vivirlo</a></div>
                 </div>
+              </article>
+
+              <article class="hx-card" id="exp-3" data-exp="3">
+                <div class="hx-media"><img src="habitat_gallery/cine.webp" alt="Residentes de Hábitat disfrutando una función en la sala de cine" loading="lazy"><div class="hx-num">03<small>de 10</small></div></div>
+                <div class="hx-body">
+                  <span class="hx-eyebrow">Cine</span>
+                  <h3>Tardes de cine, clásicos y estrenos con amigos</h3>
+                  <p class="hx-txt">Una sala de cine para disfrutar <strong>películas, musicales y conciertos</strong> en compañía. Un plan para reír, recordar y comentar la función con los amigos de la casa.</p>
+                  <div class="hx-plus"><b>Lo que hace la diferencia</b><span>Programación pensada para los gustos de nuestros residentes, con crispetas incluidas.</span></div>
+                  <div class="hx-foot"><a class="hx-next" href="#exp-4">Experiencia 04 ↓</a><a class="hx-btn hx-btn-verde" href="#planes">Quiero vivirlo</a></div>
+                </div>
+              </article>
+
+              <article class="hx-card flip" id="exp-4" data-exp="4">
+                <div class="hx-media"><img src="habitat_gallery/cc_jardines.webp" alt="Pareja de adultos mayores caminando por los senderos de Hábitat" loading="lazy"><div class="hx-num">04<small>de 10</small></div></div>
+                <div class="hx-body">
+                  <span class="hx-eyebrow">Naturaleza</span>
+                  <h3>Jardines, senderos y aire puro en el sur del Valle de Aburrá</h3>
+                  <p class="hx-txt">Caminatas suaves entre árboles, terrazas soleadas y rincones para leer o conversar. Un entorno campestre que invita a <strong>bajar el ritmo</strong> sin alejarse de la ciudad.</p>
+                  <div class="hx-plus"><b>Lo que hace la diferencia</b><span>Senderos accesibles y seguros para caminar con tranquilidad todos los días.</span></div>
+                  <div class="hx-foot"><a class="hx-next" href="#exp-5">Experiencia 05 ↓</a><a class="hx-btn hx-btn-verde" href="#planes">Quiero vivirlo</a></div>
+                </div>
+              </article>
+
+              <article class="hx-card" id="exp-5" data-exp="5">
+                <div class="hx-media"><img src="habitat_gallery/_LEU4760.webp" alt="Comedor de Hábitat con luz natural" loading="lazy"><div class="hx-num">05<small>de 10</small></div></div>
+                <div class="hx-body">
+                  <span class="hx-eyebrow">Gastronomía</span>
+                  <h3>Cinco momentos de comida casera al día, ajustados a cada residente</h3>
+                  <p class="hx-txt">Desayuno, almuerzo, comida y dos refrigerios servidos en comedores llenos de luz. El menú se adapta a las <strong>necesidades nutricionales y médicas</strong> de cada persona: dietas hiposódicas, para diabéticos o texturas modificadas.</p>
+                  <div class="hx-plus"><b>Lo que hace la diferencia</b><span>Sabor de casa con el respaldo de nuestro equipo de nutrición.</span></div>
+                  <div class="hx-foot"><a class="hx-next" href="#exp-6">Experiencia 06 ↓</a><a class="hx-btn hx-btn-verde" href="#planes">Quiero vivirlo</a></div>
+                </div>
+              </article>
+
+              <div class="hx-pause">
+                <span class="hx-chip">Ya conoces 5 de las 10 experiencias</span>
+                <h3>Vive en Hábitat Suramérica en el 2027 <em>con los precios de 2026</em></h3>
+                <p>Conoce el plan de servicios residenciales o déjanos tus datos y una asesora te contará la disponibilidad. Reserva hasta el 30 de enero.</p>
+                <div class="hx-row"><a class="hx-btn hx-btn-arena" href="#planes">Ver el plan</a><a class="hx-btn hx-btn-ghost" href="#exp-6">Seguir con la experiencia 06</a></div>
+              </div>
+
+              <article class="hx-card flip" id="exp-6" data-exp="6">
+                <div class="hx-media"><img src="habitat_gallery/Juegos.webp" alt="Residente jugando billar" loading="lazy"><div class="hx-num">06<small>de 10</small></div></div>
+                <div class="hx-body">
+                  <span class="hx-eyebrow">Juegos y vida social</span>
+                  <h3>Billar, juegos de mesa y tertulias que se vuelven amistades</h3>
+                  <p class="hx-txt">Salones de juegos, <strong>billar</strong>, cartas, bingo y celebraciones. En Hábitat Suramérica siempre hay alguien con quien compartir un café y una buena conversación.</p>
+                  <div class="hx-plus"><b>Lo que hace la diferencia</b><span>La compañía combate la soledad y le devuelve la energía a la rutina.</span></div>
+                  <div class="hx-foot"><a class="hx-next" href="#exp-7">Experiencia 07 ↓</a><a class="hx-btn hx-btn-verde" href="#planes">Quiero vivirlo</a></div>
+                </div>
+              </article>
+
+              <article class="hx-card" id="exp-7" data-exp="7">
+                <div class="hx-media"><img src="habitat_gallery/LEU2673-1.webp" alt="Residente pintando en un taller de arte" loading="lazy"><div class="hx-num">07<small>de 10</small></div></div>
+                <div class="hx-body">
+                  <span class="hx-eyebrow">Talleres</span>
+                  <h3>Talleres de arte, música y estimulación cognitiva</h3>
+                  <p class="hx-txt">Pintura, manualidades, música y juegos de memoria guiados por profesionales. Actividades diarias que mantienen la mente activa y <strong>sacan talentos</strong> que muchos no sabían que tenían.</p>
+                  <div class="hx-plus"><b>Lo que hace la diferencia</b><span>Programación diaria con acompañamiento de neuropsicología.</span></div>
+                  <div class="hx-foot"><a class="hx-next" href="#exp-8">Experiencia 08 ↓</a><a class="hx-btn hx-btn-verde" href="#planes">Quiero vivirlo</a></div>
+                </div>
+              </article>
+
+              <article class="hx-card flip" id="exp-8" data-exp="8">
+                <div class="hx-media"><img src="habitat_gallery/peluqueria.webp" alt="Residente en la peluquería de Hábitat" loading="lazy"><div class="hx-num">08<small>de 10</small></div></div>
+                <div class="hx-body">
+                  <span class="hx-eyebrow">Cuidado personal</span>
+                  <h3>Peluquería y cuidado personal para verse y sentirse bien</h3>
+                  <p class="hx-txt">Corte, cepillado y arreglo personal dentro de la misma sede. Porque sentirse bien también se nota en el espejo y en la <strong>autoestima</strong>.</p>
+                  <div class="hx-plus"><b>Lo que hace la diferencia</b><span>Sin desplazamientos ni filas: el bienestar está a unos pasos de la habitación.</span></div>
+                  <div class="hx-foot"><a class="hx-next" href="#exp-9">Experiencia 09 ↓</a><a class="hx-btn hx-btn-verde" href="#planes">Quiero vivirlo</a></div>
+                </div>
+              </article>
+
+              <article class="hx-card" id="exp-9" data-exp="9">
+                <div class="hx-media"><img src="hero_slides/idea_1_opt.webp" alt="Residente en su espacio privado tipo apartamento" loading="lazy"><div class="hx-num">09<small>de 10</small></div></div>
+                <div class="hx-body">
+                  <span class="hx-eyebrow">Tu hogar</span>
+                  <h3>Espacios privados con el confort de un hotel boutique</h3>
+                  <p class="hx-txt">Habitaciones cómodas, luminosas y accesibles, con limpieza y lavandería incluidas. Un lugar propio para descansar entre una actividad y otra, con <strong>total privacidad</strong>.</p>
+                  <div class="hx-plus"><b>Lo que hace la diferencia</b><span>Vive con tus pertenencias y objetos favoritos para sentirte en casa desde el primer día.</span></div>
+                  <div class="hx-foot"><a class="hx-next" href="#exp-10">Experiencia 10 ↓</a><a class="hx-btn hx-btn-verde" href="#planes">Quiero vivirlo</a></div>
+                </div>
+              </article>
+
+              <article class="hx-card flip" id="exp-10" data-exp="10">
+                <div class="hx-media"><img src="habitat_gallery/_MER0311.webp" alt="Enfermera de Hábitat acompañando a una residente" loading="lazy"><div class="hx-num">10<small>de 10</small></div></div>
+                <div class="hx-body">
+                  <span class="hx-eyebrow">Tranquilidad total</span>
+                  <h3>Respaldo médico y asistencial 24/7, todos los días</h3>
+                  <p class="hx-txt"><strong>Enfermería y asistencia te acompañan día y noche</strong>, con control de medicamentos y el apoyo programado de profesionales en medicina, psicología, gerontología, nutrición y acondicionamiento físico.</p>
+                  <div class="hx-plus"><b>Lo que hace la diferencia</b><span>18 años de experiencia cuidando adultos mayores. Tu familia descansa tanto como tú.</span></div>
+                  <div class="hx-foot"><a class="hx-next" href="#planes">Ver el plan ↓</a><a class="hx-btn hx-btn-verde" href="#planes">Quiero reservar</a></div>
+                </div>
+              </article>
             </div>
+          </div>
         </section>
-        <section class="video-section">
-            <div class="video-container-wrapper">
-                <div class="video-column">
-                    <div class="video-box">
-                        <img src="habitat_gallery/20260210-DEV-GOOGLE-IMAGE-ADS-ENTORNODETALLES idea 6.webp" alt="Atención y cuidado" class="video-thumb">
-                    </div>
-                </div>
-                
-                <div class="video-text">
-                    <h2 class="section-title" style="margin-bottom: 0.8rem;">Siéntete siempre en compañía</h2>
-                    <p style="font-size: 1.3rem; color: var(--text-dark); margin: 0 0 1.5rem 0; font-family: var(--font-body); line-height: 1.5;">Con la seguridad de un equipo profesional 24/7</p>
-                    <button class="cta-btn" style="margin-top: 1rem;" onclick="openFormModal()">SOLICITA INFORMACIÓN</button>
-                </div>
+
+        <!-- PLAN ÚNICO + FORMULARIO -->
+        <section class="hx hx-planes" id="planes">
+          <div class="hx-wrap">
+            <div class="hx-head">
+              <span class="hx-eyebrow">Precios 2026 para vivir el 2027</span>
+              <h2>Servicios residenciales <em>en Hábitat Suramérica</em></h2>
+              <p>Un solo plan con todo incluido: alojamiento, alimentación, actividades y cuidado profesional 24/7. Reserva hasta el 30 de enero.</p>
             </div>
+
+            <div class="hx-plan-row">
+              <article class="hx-plan">
+                <span class="hx-ribbon">Precio 2026 congelado</span>
+                <span class="hx-plan-name">Plan único</span>
+                <div class="hx-plan-dur">Servicios residenciales</div>
+                <p class="hx-plan-desc">Para vivir en Hábitat Suramérica con todas tus comodidades y el respaldo de un equipo profesional.</p>
+                <div class="hx-price"><small>Desde</small><b>$ 12.800.000 COP*</b><span class="hx-usd" id="plan-usd"></span></div>
+                <ul class="hx-feat">
+                  <li>Habitación privada, limpieza diaria y lavandería</li>
+                  <li>5 momentos de alimentación al día, ajustados a cada residente</li>
+                  <li>Enfermería las 24 horas, liderada por jefe de enfermería</li>
+                  <li>Médico general, psicología, gerontología y acondicionadores físicos</li>
+                  <li>Piscina, gimnasio, cine, jardines y zonas sociales</li>
+                  <li>Agenda diaria de actividades, talleres y vida social</li>
+                  <li>Visitas de la familia sin horarios establecidos</li>
+                </ul>
+                <p class="hx-fine">*Valor desde. Cupos sujetos a disponibilidad. Antes del ingreso hacemos una valoración para asegurar que el plan se ajusta a cada residente.</p>
+              </article>
+
+              <div class="hx-form-card" id="reservar">
+                <div class="form-card" style="box-shadow: none; padding: 0; background: transparent;">
+                    <h2 class="form-subtitle">Agenda tu visita hoy<br><span class="highlight-ochre">Residencias disponibles</span></h2>
+
+                    <form id="contact-form" class="lead-form">
+                        <div class="form-group">
+                            <label for="nombre-inline">Nombre completo</label>
+                            <input type="text" id="nombre-inline" name="nombre" required placeholder="Ej. Juan Pérez">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="celular-inline">Celular</label>
+                                <input type="tel" id="celular-inline" name="celular" required placeholder="Ej. 300 123 4567">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email-inline">Email</label>
+                                <input type="email" id="email-inline" name="email" required placeholder="correo@ejemplo.com">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="para_quien-inline">¿Para quién busca la residencia?</label>
+                            <select id="para_quien-inline" name="para_quien" required>
+                                <option value="" disabled selected>Seleccione una opción</option>
+                                <option value="Familiar">Familiar</option>
+                                <option value="Para mi">Para mí</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cuando-inline">¿Cuándo deseas tomar el servicio?</label>
+                            <select id="cuando-inline" name="cuando" required>
+                                <option value="" disabled selected>Seleccione una opción</option>
+                                <option value="En los próximos 30 días">En los próximos 30 días</option>
+                                <option value="En los próximos 3 meses">En los próximos 3 meses</option>
+                                <option value="Después de los próximos 3 meses">Después de los próximos 3 meses</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>¿Cuál de nuestros servicios te interesa?</label>
+                            <div class="services-checkbox-group" style="margin-top: 0.5rem; display: flex; flex-direction: column; gap: 0.5rem;">
+                                <div class="form-checkbox" style="margin: 0; align-items: center;">
+                                    <input type="checkbox" id="srv-residencia-inline" name="servicio[]" value="Servicio de Residencia">
+                                    <label for="srv-residencia-inline" style="font-weight: 400; font-size: 0.9rem; margin: 0; cursor: pointer;">Servicio de Residencia</label>
+                                </div>
+                                <div class="form-checkbox" style="margin: 0; align-items: center;">
+                                    <input type="checkbox" id="srv-temporal-inline" name="servicio[]" value="Alojamiento Temporal">
+                                    <label for="srv-temporal-inline" style="font-weight: 400; font-size: 0.9rem; margin: 0; cursor: pointer;">Alojamiento Temporal</label>
+                                </div>
+                                <div class="form-checkbox" style="margin: 0; align-items: center;">
+                                    <input type="checkbox" id="srv-recuperacion-inline" name="servicio[]" value="Recuperación Poshospitalaria">
+                                    <label for="srv-recuperacion-inline" style="font-weight: 400; font-size: 0.9rem; margin: 0; cursor: pointer;">Recuperación Poshospitalaria</label>
+                                </div>
+                            </div>
+                        </div>
+                        <hr style="margin: 1.5rem 0; border: none; border-top: 1px solid #c8d4c1;">
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="politica-inline" name="politica" required>
+                            <label for="politica-inline">Acepto la <a href="politica.html" target="_blank">política de tratamiento de datos</a></label>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <span>AGENDAR UNA VISITA</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+              </div>
+            </div>
+          </div>
         </section>
-</section>
-</section>
 
         <section class="testimonials-section">
             <div class="services-header">
@@ -448,6 +638,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 
     <script src="main.js?v=5"></script>
+    <script src="experiencias.js?v=1"></script>
 
     <script>
         document.addEventListener("DOMContentLoaded", function() {
@@ -469,6 +660,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     
                     document.getElementById("price-eur").innerText = `€ ${priceEUR}`;
                     document.getElementById("rate-eur").innerText = `*Tasa de cambio: $ ${trmEUR}`;
+
+                    const planUsd = document.getElementById("plan-usd");
+                    if (planUsd) planUsd.innerText = `≈ USD ${priceUSD}`;
                 })
                 .catch(error => {
                     console.error("Error fetching exchange rates:", error);
