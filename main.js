@@ -20,32 +20,32 @@ document.addEventListener('DOMContentLoaded', () => {
                 btn.innerHTML = '<span>ENVIANDO...</span>';
                 btn.disabled = true;
                 
-                const formData = new FormData();
-                
-                formData.append('nombre', rawFormData.get('nombre') || '');
-                formData.append('celular', rawFormData.get('celular') || '');
-                formData.append('email', rawFormData.get('email') || '');
-                formData.append('para_quien', rawFormData.get('para_quien') || '');
-                formData.append('cuando', rawFormData.get('cuando') || '');
-                formData.append('sede', rawFormData.get('sede') || '');
-                
-                // Unir múltiples servicios con coma si eligen varios
-                formData.append('servicio', servicios.join(', '));
-                
-                // Mapear 'politica' a 'datos' como espera el Apps Script
                 const politica = rawFormData.get('politica') ? 'Sí' : 'No';
-                formData.append('datos', politica);
-                
-                // --- NUEVO: CAPTURAR UTMS Y DATOS DE ORIGEN ---
                 const urlParams = new URLSearchParams(window.location.search);
-                formData.append('fuente_lead', 'Landing Page Caluce');
-                formData.append('sheet_name', 'Leads General');
-                formData.append('utm_source', urlParams.get('utm_source') || '');
-                formData.append('utm_medium', urlParams.get('utm_medium') || '');
-                formData.append('utm_campaign', urlParams.get('utm_campaign') || '');
-                formData.append('utm_content', urlParams.get('utm_content') || '');
-                formData.append('utm_term', urlParams.get('utm_term') || '');
+
+                // El Apps Script escribe en "Leads General" por posición, desde la columna F,
+                // sin contar la columna "Sede de interés" (F). Por eso cada valor va en el campo
+                // anterior al suyo (mismo arreglo que usa la landing de Competencia).
+                // Verificado con un lead de prueba el 2026-12-14.
+                const formData = new FormData();
+                formData.append('nombre', rawFormData.get('nombre') || '');          // C Nombre
+                let cel = (rawFormData.get('celular') || '').trim();
+                if (cel.startsWith('+')) cel = "'" + cel;
+                formData.append('celular', cel);                                      // D Celular
+                formData.append('email', rawFormData.get('email') || '');             // E Email
+                formData.append('para_quien', 'Suramérica');                          // F Sede de interés
+                formData.append('cuando', rawFormData.get('para_quien') || '');       // G Para quién
+                formData.append('servicio', rawFormData.get('cuando') || '');         // H Tiempo
+                formData.append('datos', servicios.join(', '));                       // I Servicio de interés
+                formData.append('fuente_lead', politica);                             // J Acepta datos
+                formData.append('utm_source', '');                                    // K "S"
+                formData.append('utm_medium', 'Landing Page Caluce');                 // L Fuente del lead
+                formData.append('utm_campaign', urlParams.get('utm_source') || '');   // M UTM Source
+                formData.append('utm_content', urlParams.get('utm_medium') || '');    // N UTM Medium
+                formData.append('utm_term', urlParams.get('utm_campaign') || '');     // O UTM Campaign
+                // P (UTM Content): la URL completa, que ya trae todos los UTM y el gclid
                 formData.append('url_origen', window.location.href);
+                formData.append('sheet_name', 'Leads General');
                 
                 const params = new URLSearchParams();
                 for (const pair of formData.entries()) {
