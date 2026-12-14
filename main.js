@@ -39,7 +39,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 formData.append('datos', servicios.join(', '));                       // I Servicio de interés
                 formData.append('fuente_lead', politica);                             // J Acepta datos
                 formData.append('utm_source', '');                                    // K "S"
-                formData.append('utm_medium', 'Landing Page Caluce');                 // L Fuente del lead
+                formData.append('utm_medium', 'Landing Page Suramérica');                 // L Fuente del lead
                 formData.append('utm_campaign', urlParams.get('utm_source') || '');   // M UTM Source
                 formData.append('utm_content', urlParams.get('utm_medium') || '');    // N UTM Medium
                 formData.append('utm_term', urlParams.get('utm_campaign') || '');     // O UTM Campaign
